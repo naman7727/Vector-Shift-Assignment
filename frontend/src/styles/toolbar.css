@@ -1,0 +1,28 @@
+.toolbar {
+     display: flex;
+     gap: 14px;
+     padding: 12px;
+     border-bottom: 1px solid #e5e7eb;
+}
+
+.toolbar-button {
+     background-color: #111827;
+     /* dark blue */
+     color: #ffffff;
+     padding: 10px 18px;
+     border-radius: 10px;
+     font-size: 14px;
+     font-weight: 500;
+     cursor: grab;
+     user-select: none;
+     transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.toolbar-button:hover {
+     background-color: #1f2937;
+}
+
+.toolbar-button:active {
+     cursor: grabbing;
+     transform: scale(0.97);
+}
